@@ -1,0 +1,16 @@
+blinker==1.9.0
+click==8.3.1
+colorama==0.4.6
+fastcrc==0.3.4
+Flask==3.1.2
+flask-cors==6.0.1
+grpcio==1.76.0
+itsdangerous==2.2.0
+Jinja2==3.1.6
+lxml==6.0.2
+MarkupSafe==3.0.3
+mavsdk==3.10.2
+protobuf==6.33.1
+pymavlink==2.4.49
+typing_extensions==4.15.0
+Werkzeug==3.1.3

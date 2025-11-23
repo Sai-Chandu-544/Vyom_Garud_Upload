@@ -1,0 +1,90 @@
+/* frontend/src/App.css */
+* { box-sizing: border-box; }
+body, html, #root { height: 100%; margin: 0; font-family: Inter, system-ui, Arial; }
+
+.wrap { display: flex; height: 100vh; }
+.left {
+  width: 380px;
+  background: linear-gradient(180deg,#071024,#0b1b2b);
+  color: #e6eef8;
+  padding: 18px;
+  overflow-y: auto;
+}
+.brand { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; }
+.brand h1 { margin:0; font-size:20px; letter-spacing:0.3px; }
+.conn { padding:6px 10px; border-radius:8px; font-weight:600; }
+.conn.ok { background:#063; color:#dfffe0; }
+.conn.bad { background:#520000; color:#ffd6d6; }
+
+.controls { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:18px; }
+.btn {
+  padding:12px 10px; border-radius:10px; border:0; font-weight:700; cursor:pointer; color:#032;
+  box-shadow: 0 6px 14px rgba(2,6,23,0.45);
+}
+.btn:disabled { opacity:0.45; cursor:not-allowed; box-shadow:none; }
+
+.arm { background: linear-gradient(90deg,#32d583,#0bb34d); color:#042; }
+.disarm { background: linear-gradient(90deg,#ff8a8a,#ff4b4b); color:#300; }
+.takeoff { background: linear-gradient(90deg,#7fbaff,#2c7be5); color:#052; }
+.land { background: linear-gradient(90deg,#ffc58a,#ff8e2b); color:#5b2b00; }
+.rtl { background: linear-gradient(90deg,#b489ff,#7a4dff); color:#21004a; }
+
+.videoCard { margin-top:10px; }
+.video { width:100%; border-radius:8px; border:2px solid rgba(255,255,255,0.04); height:200px; object-fit:cover; background:#000; }
+
+.telemetryCard { margin-top:14px; background:rgba(255,255,255,0.03); padding:12px; border-radius:8px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.card { background: rgba(255,255,255,0.02); border-radius:8px; padding:10px; }
+.label { font-size:12px; opacity:0.7; }
+.value { font-size:16px; margin-top:6px; font-weight:700; color:#fff; }
+
+.mapArea { flex:1; }
+
+
+.telemetry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  padding: 10px;
+}
+
+.t-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #111;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  box-shadow: 0 0 6px rgba(0,0,0,0.3);
+  transition: 0.2s ease;
+}
+
+.t-card:hover {
+  border-color: #00eaff;
+  box-shadow: 0 0 12px rgba(0, 234, 255, 0.5);
+  transform: translateY(-4px);
+}
+
+.t-icon {
+  font-size: 26px;
+  width: 32px;
+  text-align: center;
+  color: #00eaff;
+  text-shadow: 0 0 6px #00eaff;
+}
+
+.t-label {
+  font-size: 12px;
+  color: #aaa;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.t-value {
+  font-size: 18px;
+  font-weight: bold;
+  color: #00eaff;
+  text-shadow: 0 0 6px #00eaff;
+}
